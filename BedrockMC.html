@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>BredrockMC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Press Start 2P', cursive;
+    background: linear-gradient(180deg,#0d0d0d,#1b1b1b);
+    color:white;
+}
+
+header{
+    width:100%;
+    height:500px;
+    background:url('https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/38/Bedrock_JE2_BE2.png') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-bottom:5px solid #00ff88;
+}
+
+header h1{
+    font-size:50px;
+    color:#00ff88;
+    text-shadow:
+    0 0 10px #00ff88,
+    0 0 20px #00ff88,
+    0 0 40px #00ff88;
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+    border-radius:20px;
+}
+
+nav{
+    background:#111;
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    background:#222;
+    padding:12px 20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#00ff88;
+    color:black;
+}
+
+.container{
+    padding:50px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:28px;
+    color:#00ff88;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:280px;
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,255,136,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+    text-align:center;
+}
+
+.card-content h2{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.price{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.cherry{
+    color:#ff4da6;
+    text-shadow:0 0 10px #ff4da6;
+}
+
+.vip{
+    color:#00ff66;
+    text-shadow:0 0 10px #00ff66;
+}
+
+.prime{
+    color:#00aaff;
+    text-shadow:0 0 10px #00aaff;
+}
+
+.ultra{
+    color:#bb66ff;
+    text-shadow:0 0 10px #bb66ff;
+}
+
+footer{
+    background:#111;
+    padding:40px 20px;
+    text-align:center;
+    margin-top:50px;
+}
+
+.socials{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    font-size:40px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    transform:scale(1.2);
+}
+
+.whatsapp{
+    color:#25D366;
+}
+
+.discord{
+    color:#5865F2;
+}
+
+.number{
+    margin-top:20px;
+    font-size:18px;
+    color:#00ff88;
+}
+
+</style>
+
+<!-- ICONES -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+<header>
+    <h1>BedrockMC</h1>
+</header>
+
+<nav>
+    <a href="#kits">Kits</a>
+    <a href="#vips">Vips</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="container" id="kits">
+
+    <h2 class="section-title">KITS DO SERVIDOR</h2>
+
+    <div class="cards">
+
+        <!-- CHERRY -->
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0b/Purple_Shulker_Box_JE2_BE2.png" alt="">
+            <div class="card-content">
+                <h2 class="cherry">KIT CHERRY</h2>
+                <p>Kit especial rosa com itens exclusivos.</p>
+                <div class="price cherry">R$ 10,00</div>
+            </div>
+        </div>
+
+        <!-- VIP -->
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0b/Green_Shulker_Box_JE2_BE2.png" alt="">
+            <div class="card-content">
+                <h2 class="vip">VIP</h2>
+                <p>Benefícios especiais no servidor.</p>
+                <div class="price vip">R$ 5,00</div>
+            </div>
+        </div>
+
+        <!-- PRIME -->
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9c/Blue_Shulker_Box_JE2_BE2.png" alt="">
+            <div class="card-content">
+                <h2 class="prime">PRIME</h2>
+                <p>Vantagens premium e comandos extras.</p>
+                <div class="price prime">R$ 7,50</div>
+            </div>
+        </div>
+
+        <!-- ULTRA -->
+        <div class="card">
+            <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0b/Purple_Shulker_Box_JE2_BE2.png" alt="">
+            <div class="card-content">
+                <h2 class="ultra">ULTRA+</h2>
+                <p>O melhor pacote do servidor.</p>
+                <div class="price ultra">R$ 15,00</div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="contato">
+
+    <h2>CONTATO</h2>
+
+    <div class="number">
+        WhatsApp: (43) 99129-5827
+    </div>
+
+    <div class="socials">
+
+        <a class="whatsapp" href="https://wa.me/5543991295827" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a class="discord" href="#">
+            <i class="fa-brands fa-discord"></i>
+        </a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
